@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Tarkov Shader Preparation Fix** for Windows.
 
 <p align="center">
-  <a href="https://tarkovshader.wonderchain.fun/">
+  <a href="https://tarkovshader.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Tarkov%20Shader%20Preparation%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tarkov Shader Preparation Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[tarkovshader.wonderchain.fun](https://tarkovshader.wonderchain.fun/)** |
-| **Full URL** | `https://tarkovshader.wonderchain.fun/` |
+| **Direct link** | **[tarkovshader.kolmods.com](https://tarkovshader.kolmods.com/)** |
+| **Full URL** | `https://tarkovshader.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tarkovshader.wonderchain.fun](https://tarkovshader.wonderchain.fun/)** (link above)
+1. Click **[Download — tarkovshader.kolmods.com](https://tarkovshader.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://tarkovshader.wonderchain.fun/"><strong>⬇ Download Tarkov Shader Preparation Fix now</strong></a></p>
+<p align="center"><a href="https://tarkovshader.kolmods.com/"><strong>⬇ Download Tarkov Shader Preparation Fix now</strong></a></p>
 
 ---
 
